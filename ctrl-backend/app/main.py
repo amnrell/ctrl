@@ -5,6 +5,8 @@ from app.routers import auth, health, users, moods
 from app.utils.swagger_oauth_fix import fix_swagger_login
 
 
+import utils.transport
+import utils.session
 app = FastAPI(title="CTRL Backend")
 
 
