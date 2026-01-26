@@ -2,6 +2,8 @@
 from fastapi import FastAPI
 from app.routers import health, users, moods
 
+import utils.transport
+import utils.session
 app = FastAPI(title="CTRL Backend")
 
 API_PREFIX = "/api/v1"
